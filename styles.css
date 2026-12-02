@@ -81,3 +81,35 @@ h1 em,h2 em{color:#9A7B43}
 @media(max-width:680px){
   .nav{background:#F3EFE6;border-bottom-color:var(--line)}
 }
+
+
+/* Refined hero composition: editorial labels instead of the monogram badge */
+.core{
+  width:auto;
+  height:auto;
+  min-width:0;
+  min-height:0;
+  padding:0 0 0 24px;
+  border:0;
+  border-left:1px solid rgba(154,123,67,.48);
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  gap:13px;
+}
+.core span{
+  display:block;
+  color:#80683D;
+  font:500 11px var(--mono);
+  letter-spacing:.2em;
+  line-height:1.4;
+}
+.core span span{color:#9A7B43}
+@media(max-width:680px){
+  .core{padding-left:17px;gap:10px}
+  .core span{font-size:10px}
+}
