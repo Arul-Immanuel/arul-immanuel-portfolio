@@ -288,3 +288,105 @@ h1 em,h2 em{color:#9A7B43}
   .project-highlights>div{border-right:0!important;border-bottom:1px solid rgba(43,39,32,.15)}
   .project-highlights>div:last-child{border-bottom:0}
 }
+
+
+/* Certificate image gallery */
+.cert-image{
+  appearance:none;
+  -webkit-appearance:none;
+  width:100%;
+  min-width:0;
+  padding:0 0 15px;
+  text-align:left;
+  color:#292724;
+  font:inherit;
+  background:#FBF9F4;
+  border:1px solid rgba(154,123,67,.25);
+  cursor:pointer;
+  overflow:hidden;
+}
+.cert-image:hover{border-color:#B99A5D;box-shadow:0 12px 28px rgba(45,39,29,.10)}
+.cert-preview{
+  display:block;
+  width:100%;
+  aspect-ratio:200/142;
+  background-image:url("assets/certificates/certificate-atlas.webp");
+  background-repeat:no-repeat;
+  background-size:400% 600%;
+  background-position:var(--cert-pos,0% 0%);
+  background-color:#eee9df;
+  border-bottom:1px solid rgba(43,39,32,.10);
+  margin-bottom:14px;
+}
+.cert-image small{display:block;padding:0 16px;color:#8C6F3C;font-size:7px;line-height:1.6}
+.cert-image b{display:block;padding:0 16px;font-size:12px;line-height:1.55;margin:8px 0 7px;color:#292724}
+.cert-image em{display:block;padding:0 16px;font-size:9px;font-style:normal;color:#776F63;margin-top:auto}
+.cert-image .cert-open{
+  display:block;
+  margin:13px 16px 0;
+  padding-top:10px;
+  border-top:1px solid rgba(43,39,32,.12);
+  color:#8C6F3C;
+  font:8px var(--mono);
+  letter-spacing:.11em;
+}
+.cert-image[hidden]{display:none!important}
+.cert-modal[hidden]{display:none!important}
+.cert-modal{
+  position:fixed;
+  inset:0;
+  z-index:1000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+.cert-modal-backdrop{
+  position:absolute;
+  inset:0;
+  background:rgba(22,20,17,.78);
+  backdrop-filter:blur(5px);
+}
+.cert-modal-dialog{
+  position:relative;
+  z-index:1;
+  width:min(900px,94vw);
+  max-height:92vh;
+  overflow:auto;
+  background:#F3EFE6;
+  border:1px solid rgba(185,154,93,.65);
+  box-shadow:0 25px 80px rgba(0,0,0,.35);
+}
+.cert-modal-close{
+  position:absolute;
+  z-index:2;
+  top:10px;
+  right:10px;
+  width:38px;
+  height:38px;
+  border:1px solid rgba(43,39,32,.22);
+  background:#FBF9F4;
+  color:#292724;
+  font:26px/1 var(--sans);
+  cursor:pointer;
+}
+.cert-modal-image{
+  width:100%;
+  aspect-ratio:200/142;
+  background-image:url("assets/certificates/certificate-atlas.webp");
+  background-repeat:no-repeat;
+  background-size:400% 600%;
+  background-position:var(--cert-pos,0% 0%);
+  background-color:#eee9df;
+}
+.cert-modal-copy{padding:18px 24px 22px;border-top:1px solid var(--line)}
+.cert-modal-copy small{font:9px var(--mono);letter-spacing:.12em;color:#8C6F3C}
+.cert-modal-copy h3{font-size:18px;line-height:1.4;margin:7px 45px 3px 0;color:#292724}
+.cert-modal-copy p{font-size:10px;color:#766F63;margin:0}
+body.cert-modal-open{overflow:hidden}
+@media(max-width:680px){
+ .cert-modal{padding:12px}
+ .cert-modal-dialog{width:100%}
+ .cert-modal-copy{padding:14px 16px 18px}
+ .cert-modal-copy h3{font-size:15px}
+}
