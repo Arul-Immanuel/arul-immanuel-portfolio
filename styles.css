@@ -113,3 +113,23 @@ h1 em,h2 em{color:#9A7B43}
   .core{padding-left:17px;gap:10px}
   .core span{font-size:10px}
 }
+
+
+/* Improve small-text contrast on the ivory hero */
+.overline{
+  color:#514735 !important;
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:.16em;
+}
+.eyebrow{
+  color:#6B542F !important;
+  font-weight:500;
+}
+.hero-meta{
+  color:#625A4D !important;
+  font-weight:500;
+}
+.float small,.art-caption,.scroll span{
+  color:#6B542F !important;
+}
