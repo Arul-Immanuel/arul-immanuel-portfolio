@@ -310,7 +310,7 @@ h1 em,h2 em{color:#9A7B43}
   display:block;
   width:100%;
   aspect-ratio:200/142;
-  background-image:url("https://raw.githubusercontent.com/Arul-Immanuel/arul-immanuel-portfolio/main/assets/certificates/certificate-atlas.webp?v=4");
+  background-image:url("https://raw.githubusercontent.com/Arul-Immanuel/arul-immanuel-portfolio/main/assets/certificates/certificate-atlas-v2.avif?v=1");
   background-repeat:no-repeat;
   background-size:400% 600%;
   background-position:var(--cert-pos,0% 0%);
@@ -373,7 +373,7 @@ h1 em,h2 em{color:#9A7B43}
 .cert-modal-image{
   width:100%;
   aspect-ratio:200/142;
-  background-image:url("https://raw.githubusercontent.com/Arul-Immanuel/arul-immanuel-portfolio/main/assets/certificates/certificate-atlas.webp?v=4");
+  background-image:url("https://raw.githubusercontent.com/Arul-Immanuel/arul-immanuel-portfolio/main/assets/certificates/certificate-atlas-v2.avif?v=1");
   background-repeat:no-repeat;
   background-size:400% 600%;
   background-position:var(--cert-pos,0% 0%);
