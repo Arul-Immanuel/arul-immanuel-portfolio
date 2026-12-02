@@ -133,3 +133,10 @@ h1 em,h2 em{color:#9A7B43}
 .float small,.art-caption,.scroll span{
   color:#6B542F !important;
 }
+
+
+/* Keep emphasized About-section details readable on ivory */
+.copy strong{
+  color:#725A31 !important;
+  font-weight:800;
+}
