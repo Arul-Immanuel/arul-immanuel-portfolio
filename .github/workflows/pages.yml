@@ -24,6 +24,15 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Extract retail dashboard screenshots
+        run: |
+          mkdir -p assets/projects/source
+          unzip -o assets/projects/retail_dashboard_screenshots.zip -d assets/projects/source
+          mv "assets/projects/source/pic 1.png" assets/projects/retail-dashboard-all-years.png
+          mv "assets/projects/source/Screenshot (271).png" assets/projects/retail-dashboard-2024.png
+          mv "assets/projects/source/pic3.png" assets/projects/retail-dashboard-2025.png
+          mv "assets/projects/source/pic4.png" assets/projects/retail-dashboard-2026.png
+          rm -rf assets/projects/source assets/projects/retail_dashboard_screenshots.zip
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
