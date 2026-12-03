@@ -309,12 +309,9 @@ h1 em,h2 em{color:#9A7B43}
 .cert-preview{
   display:block;
   width:100%;
-  aspect-ratio:200/142;
-  background-image:url("https://raw.githubusercontent.com/Arul-Immanuel/arul-immanuel-portfolio/main/assets/certificates/certificate-atlas-v2.avif?v=1");
-  background-repeat:no-repeat;
-  background-size:400% 600%;
-  background-position:var(--cert-pos,0% 0%);
-  background-color:#eee9df;
+  height:215px;
+  object-fit:contain;
+  background:#eee9df;
   border-bottom:1px solid rgba(43,39,32,.10);
   margin-bottom:14px;
 }
@@ -371,13 +368,23 @@ h1 em,h2 em{color:#9A7B43}
   cursor:pointer;
 }
 .cert-modal-image{
+  display:block;
   width:100%;
-  aspect-ratio:200/142;
-  background-image:url("https://raw.githubusercontent.com/Arul-Immanuel/arul-immanuel-portfolio/main/assets/certificates/certificate-atlas-v2.avif?v=1");
-  background-repeat:no-repeat;
-  background-size:400% 600%;
-  background-position:var(--cert-pos,0% 0%);
-  background-color:#eee9df;
+  max-width:100%;
+  max-height:72vh;
+  height:auto;
+  object-fit:contain;
+  margin:0 auto;
+  background:#eee9df;
+}
+.cert-modal-original{
+  display:inline-block;
+  margin-top:9px;
+  color:#8C6F3C;
+  font:8px var(--mono);
+  letter-spacing:.12em;
+  text-decoration:underline;
+  text-underline-offset:3px;
 }
 .cert-modal-copy{padding:18px 24px 22px;border-top:1px solid var(--line)}
 .cert-modal-copy small{font:9px var(--mono);letter-spacing:.12em;color:#8C6F3C}

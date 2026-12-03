@@ -3,18 +3,24 @@ const certModal=document.querySelector('#certModal');
 const certModalImage=document.querySelector('#certModalImage');
 const certModalTitle=document.querySelector('#certModalTitle');
 const certModalMeta=document.querySelector('#certModalMeta');
+const certModalOriginal=document.querySelector('#certModalOriginal');
 const certModalClose=document.querySelector('#certModalClose');
 let previouslyFocused=null;
 function closeCertificateModal(){
   if(!certModal||certModal.hidden)return;
   certModal.hidden=true;
   certModal.setAttribute('aria-hidden','true');
+  certModalImage.removeAttribute('src');
+  certModalOriginal.removeAttribute('href');
   document.body.classList.remove('cert-modal-open');
   if(previouslyFocused)previouslyFocused.focus();
 }
 document.querySelectorAll('.cert-image').forEach(card=>card.addEventListener('click',()=>{
   previouslyFocused=card;
-  certModalImage.style.setProperty('--cert-pos',card.dataset.pos||'0% 0%');
+  const image=card.dataset.image;
+  certModalImage.src=image;
+  certModalImage.alt=(card.dataset.title||'Certificate')+' page image';
+  certModalOriginal.href=image;
   certModalTitle.textContent=card.dataset.title||'Certificate';
   certModalMeta.textContent=card.querySelector('small')?.textContent+' · '+(card.dataset.meta||'');
   certModal.hidden=false;
