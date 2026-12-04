@@ -412,3 +412,82 @@ body.cert-modal-open{overflow:hidden}
 .project-shot figcaption strong{color:var(--ink);font-size:11px}
 .project-shot figcaption span{color:var(--muted);font-size:10px}
 @media(max-width:680px){.project-gallery{grid-template-columns:1fr}.project-shot-wide{grid-column:auto}.project-gallery-heading{align-items:flex-start;flex-direction:column;gap:5px}}
+
+/* Lumora — compact entrepreneurship project card */
+.lumora-project{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:24px;
+  margin-top:16px;
+  padding:clamp(20px,3vw,32px);
+  border:1px solid rgba(154,123,67,.35);
+  background:#F7F3EA;
+  color:#292724;
+}
+.lumora-project-main>small,
+.lumora-range>small{
+  color:#8C6F3C;
+  font:8px var(--mono);
+  letter-spacing:.13em;
+}
+.lumora-project h3{
+  margin:10px 0 7px;
+  color:#292724;
+  font-size:clamp(19px,2.4vw,25px);
+  letter-spacing:-.035em;
+}
+.lumora-project p{
+  margin:0;
+  max-width:680px;
+  color:#625B50;
+  font-size:11px;
+  line-height:1.8;
+}
+.lumora-scents{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin-top:14px;
+}
+.lumora-scents span{
+  padding:6px 9px;
+  border:1px solid rgba(154,123,67,.3);
+  color:#725A31;
+  font:8px var(--mono);
+  letter-spacing:.08em;
+}
+.lumora-project .lumora-tagline{
+  margin-top:13px;
+  color:#8C6F3C;
+  font-size:11px;
+  font-style:italic;
+}
+.lumora-handle{
+  margin-top:7px;
+  color:#766F63;
+  font:8px var(--mono);
+  letter-spacing:.06em;
+}
+.lumora-range{
+  max-width:190px;
+  padding:15px 17px;
+  border-left:1px solid rgba(154,123,67,.3);
+}
+.lumora-range strong{
+  display:block;
+  margin:8px 0 5px;
+  color:#9A7B43;
+  font-size:clamp(21px,2.5vw,28px);
+  letter-spacing:-.04em;
+}
+.lumora-range span{
+  display:block;
+  color:#766F63;
+  font-size:9px;
+  line-height:1.6;
+}
+@media(max-width:680px){
+  .lumora-project{grid-template-columns:1fr;gap:18px}
+  .lumora-range{max-width:none;padding:13px 0 0;border-left:0;border-top:1px solid rgba(154,123,67,.3)}
+}
